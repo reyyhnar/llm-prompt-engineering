@@ -1,0 +1,14 @@
+DATA 1 - Normal
+2026-12-27T08:00:00Z ERROR service=auth error_code=AUTH_401 retryable=false message="Invalid access token"
+
+DATA 2 - Normal
+2026-12-27T08:01:00Z ERROR service=payment error_code=PAY_503 retryable=true message="Service unavailable"
+
+DATA 3 - Normal
+2026-12-27T08:02:00Z WARN service=database error_code=DB_408 retryable=true message="Connection timeout"
+
+DATA 4 - Edge Case
+2026-12-27T08:03:00Z ERROR service=storage retryable=false message="File not found"
+
+DATA 5 - Edge Case
+2026-12-27 08:04:00 UTC | notification | ERR | retry: yes | Message delivery failed

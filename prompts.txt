@@ -1,0 +1,112 @@
+==================================================
+V1 - Baseline Zero-Shot
+==================================================
+
+Ubah log server berikut menjadi JSON.
+
+[INPUT LOG]
+
+
+==================================================
+V2 - Struktur dan Skema
+==================================================
+
+Konversikan log server berikut menjadi satu objek JSON yang valid.
+
+Gunakan skema berikut:
+- timestamp: string dengan format ISO 8601 UTC.
+- level: string (INFO, WARN, ERROR, atau DEBUG).
+- service: string.
+- error_code: string atau null.
+- retryable: boolean atau null.
+
+Output hanya berisi objek JSON tanpa Markdown, penjelasan, atau field tambahan.
+
+Input:
+"""
+[INPUT LOG]
+"""
+
+
+==================================================
+V3 - Role dan Few-Shot
+==================================================
+
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas mengolah log server.
+
+Konversikan log menjadi satu objek JSON dengan skema:
+- timestamp: string dengan format ISO 8601 UTC.
+- level: string (INFO, WARN, ERROR, atau DEBUG).
+- service: string.
+- error_code: string atau null.
+- retryable: boolean atau null.
+
+Contoh 1:
+
+Input:
+2026-12-26T09:00:00Z ERROR service=email retryable=false
+
+Output:
+{"timestamp":"2026-12-26T09:00:00Z","level":"ERROR","service":"email","error_code":null,"retryable":false}
+
+Contoh 2:
+
+Input:
+2026-12-26 10:00:00 UTC | gateway | ERR | code: GW_502
+
+Output:
+{"timestamp":"2026-12-26T10:00:00Z","level":"ERROR","service":"gateway","error_code":"GW_502","retryable":null}
+
+Output hanya berisi objek JSON tanpa Markdown, penjelasan, atau field tambahan.
+
+Input:
+"""
+[INPUT LOG]
+"""
+
+
+==================================================
+V4 - Optimasi Penalaran dan Parameter
+==================================================
+
+Anda adalah Senior Site Reliability Engineer (SRE) yang bertugas mengolah log server.
+
+Konversikan log menjadi satu objek JSON dengan skema:
+- timestamp: string dengan format ISO 8601 UTC.
+- level: string (INFO, WARN, ERROR, atau DEBUG).
+- service: string.
+- error_code: string atau null.
+- retryable: boolean atau null.
+
+Contoh 1:
+
+Input:
+2026-12-26T09:00:00Z ERROR service=email retryable=false
+
+Output:
+{"timestamp":"2026-12-26T09:00:00Z","level":"ERROR","service":"email","error_code":null,"retryable":false}
+
+Contoh 2:
+
+Input:
+2026-12-26 10:00:00 UTC | gateway | ERR | code: GW_502
+
+Output:
+{"timestamp":"2026-12-26T10:00:00Z","level":"ERROR","service":"gateway","error_code":"GW_502","retryable":null}
+
+Aturan verifikasi:
+1. Identifikasi setiap field berdasarkan informasi pada log.
+2. Normalisasi timestamp ke format ISO 8601 UTC.
+3. Normalisasi ERR menjadi ERROR.
+4. Konversikan yes/no menjadi true/false.
+5. Jika error_code atau retryable tidak tersedia, gunakan null.
+6. Jangan mengarang informasi yang tidak tersedia.
+7. Periksa kelengkapan field, tipe data, dan sintaks JSON sebelum memberikan output.
+8. Pastikan output dapat diproses langsung menggunakan json.loads().
+
+Output hanya berisi objek JSON tanpa Markdown, penjelasan, atau field tambahan.
+
+Input:
+"""
+[INPUT LOG]
+"""
