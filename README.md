@@ -158,7 +158,9 @@ Indikator evaluasi meliputi:
 
 ### Hasil Validasi Otomatis
 
-![Hasil Validasi Python](screenshots/hasil_validasi.png)
+![Hasil Validasi Python](screenshots/hasil_validasi_1.png)
+
+![Hasil Validasi Python](screenshots/hasil_validasi_2.png)
 
 Hasil validasi lengkap tersedia pada file [`hasil_evaluasi.txt`](hasil_evaluasi.txt).
 
