@@ -162,8 +162,6 @@ Indikator evaluasi meliputi:
 
 ![Hasil Validasi Python](screenshots/hasil_validasi_2.png)
 
-Hasil validasi lengkap tersedia pada file [`hasil_evaluasi.txt`](hasil_evaluasi.txt).
-
 ---
 
 ## 4. Tabel Perbandingan Metrik
@@ -186,44 +184,6 @@ Hasil validasi lengkap tersedia pada file [`hasil_evaluasi.txt`](hasil_evaluasi.
 
 ---
 
-## 5. Struktur Repositori
-
-```text
-llm-prompt-engineering/
-├── outputs/
-│   ├── V1-1.txt sampai V1-5.txt
-│   ├── V2-1.txt sampai V2-5.txt
-│   ├── V3-1.txt sampai V3-5.txt
-│   └── V4-1.txt sampai V4-5.txt
-├── screenshots/
-│   ├── v1_data1.png
-│   ├── v2_data1.png
-│   ├── v3_data1.png
-│   ├── v4_data1.png
-│   └── hasil_validasi.png
-├── dataset.txt
-├── prompts.txt
-├── validasi.py
-├── hasil_evaluasi.txt
-└── README.md
-```
-
----
-
-## 6. Cara Menjalankan Program
-
-Pastikan Python sudah terpasang pada perangkat.
-
-Buka terminal pada direktori proyek, kemudian jalankan:
-
-```bash
-python validasi.py
-```
-
-Program akan menampilkan jumlah data yang diuji, keberhasilan parsing, kepatuhan skema, jumlah output akurat, dan persentase akurasi setiap versi prompt.
-
----
-
-## 7. Kesimpulan
+## 5. Kesimpulan
 
 Berdasarkan hasil pengujian, penambahan struktur dan definisi skema pada V2 memberikan peningkatan akurasi terbesar, yaitu dari 0% menjadi 100%. Penambahan persona, contoh few-shot, serta aturan verifikasi pada V3 dan V4 mempertahankan akurasi sebesar 100% pada kelima sampel pengujian. Hasil ini memperlihatkan bahwa instruksi yang spesifik dan terstruktur berperan penting dalam menghasilkan output LLM yang sesuai dengan skema dan kebutuhan pengolahan data otomatis. Pengaruh tambahan V3 dan V4 terhadap akurasi belum dapat dibedakan karena seluruh sampel sudah berhasil pada V2.
