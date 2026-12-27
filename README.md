@@ -3,7 +3,7 @@
 - **Nama:** Reyhana Alya Roren
 - **NIM:** 312310089
 - **Studi Kasus:** Kasus A — Konversi Log Server ke JSON Terstruktur
-- **Model LLM:** ChatGPT
+- **Model LLM:** GPT-6.2 Sol (High) via ChatGPT
 - **Tools:** Python, Visual Studio Code, GitHub
 - **Skema Wajib:** `{timestamp, level, service, error_code, retryable}`
 
