@@ -1,0 +1,51 @@
+========== V1 ==========
+Data 1: Skema tidak sesuai
+Data 2: Skema tidak sesuai
+Data 3: Skema tidak sesuai
+Data 4: Skema tidak sesuai
+Data 5: Skema tidak sesuai
+------------------------
+File diuji: 5/5
+Parsing berhasil: 5/5
+Skema valid: 0/5
+Output akurat: 0/5
+Akurasi: 0%
+
+========== V2 ==========
+Data 1: Valid dan akurat
+Data 2: Valid dan akurat
+Data 3: Valid dan akurat
+Data 4: Valid dan akurat
+Data 5: Valid dan akurat
+------------------------
+File diuji: 5/5
+Parsing berhasil: 5/5
+Skema valid: 5/5
+Output akurat: 5/5
+Akurasi: 100%
+
+========== V3 ==========
+Data 1: Valid dan akurat
+Data 2: Valid dan akurat
+Data 3: Valid dan akurat
+Data 4: Valid dan akurat
+Data 5: Valid dan akurat
+------------------------
+File diuji: 5/5
+Parsing berhasil: 5/5
+Skema valid: 5/5
+Output akurat: 5/5
+Akurasi: 100%
+
+========== V4 ==========
+Data 1: Valid dan akurat
+Data 2: Valid dan akurat
+Data 3: Valid dan akurat
+Data 4: Valid dan akurat
+Data 5: Valid dan akurat
+------------------------
+File diuji: 5/5
+Parsing berhasil: 5/5
+Skema valid: 5/5
+Output akurat: 5/5
+Akurasi: 100%
