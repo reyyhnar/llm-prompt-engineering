@@ -1,0 +1,1 @@
+{"timestamp":"2026-12-27T08:01:00Z","level":"ERROR","service":"payment","error_code":"PAY_503","retryable":true,"message":"Service unavailable"}

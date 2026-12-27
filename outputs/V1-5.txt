@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-12-27T08:04:00Z",
+  "level": "ERROR",
+  "service": "notification",
+  "retryable": true,
+  "message": "Message delivery failed"
+}
